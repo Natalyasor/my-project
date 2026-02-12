@@ -17,7 +17,7 @@ const Navbar = () => {
     <img src ="/logo.svg" alt="logo" className="h-9"/>
    </div>
    <button
-          className="text-gold md:hidden"
+          className="text-hell-green md:hidden"
           onClick={toggleMenu}
         >
           {isOpen ? (
@@ -31,20 +31,21 @@ const Navbar = () => {
           )}
         </button>
         
-<ul className={"hidden md:flex space-x-8 text-gold font-medium"}>
-    <li><Link to='/About' className="text-gold hover:text-white transition duration-500">{t("about")}</Link></li>
-     <li><Link to='/Service' className="text-gold hover:text-white transition duration-500">{t("service")}</Link></li>
-      <li><Link to='/Contacts' className="text-gold hover:text-white transition duration-500">{t("contacts")}</Link></li>
-       <li><Link to="/Tariffs" className="text-gold hover:text-white transition duration-500">{t("tariffs")}</Link></li>
+<ul className={"hidden md:flex space-x-8 text-hell-green font-bold"}>
+    <li><Link to='/About' className="text-hell-green font-bold hover:text-white transition duration-500">{t("about")}</Link></li>
+     <li><Link to='/Service' className="text-hell-green font-bold hover:text-white transition duration-500">{t("service")}</Link></li>
+      <li><Link to='/Contacts' className="text-hell-green font-bold hover:text-white transition duration-500">{t("contacts")}</Link></li>
+       <li><Link to="/Tariffs" className="text-hell-green font-bold hover:text-white transition duration-500">{t("tariffs")}</Link></li>
    <LanguageSwitcher/>
 </ul>
 </div>
 {isOpen && (
     <ul className="md:hidden absolute top-full left-0 w-1/3  bg-gray-950 text-gold px-4 py-4 flex flex-col gap-4 z-10">
-  <li><a  href="#" className="text-gold hover:text-white transition duration-500">Про мене</a></li>
-     <li><a  href="#" className="text-gold hover:text-white transition duration-500">Послуги</a></li>
-      <li><a  href="#" className="text-gold hover:text-white transition duration-500">Контакти</a></li>
-       <li><a  href="#" className="text-gold hover:text-white transition duration-500">Тарифи</a></li>
+  <li><a  href="#" className="text-hell-green font-bold hover:text-white transition duration-500">{t("about")}</a></li>
+     <li><a  href="#" className="text-hell-green font-bold hover:text-white transition duration-500">{t("service")}</a></li>
+      <li><a  href="#" className="text-hell-green font-bold hover:text-white transition duration-500">{t("contacts")}</a></li>
+       <li><a  href="#" className="text-hell-green font-bold hover:text-white transition duration-500">{t("tariffs")}</a></li>
+      <LanguageSwitcher/>
     </ul>
 )
 

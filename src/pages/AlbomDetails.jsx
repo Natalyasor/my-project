@@ -54,7 +54,7 @@ const AlbomDetails = () => {
       
     </div>
        <div className="flex text-center justify-center mt-10">
-        <Link to ='/Service' className="bg-gold-rot lg:py-2 md:py-1 lg:px-6 md:px-3 lg:text-lg md:text-sm font-semibold text-green-950 hover:text-white rounded duration transition-500 w-1/2">Повернутися до послуг</Link>
+        <Link to ='/Service' className="bg-hell-pink lg:py-2 md:py-1 lg:px-6 md:px-3 lg:text-lg md:text-sm font-bold hover:bg-dunkel-pink rounded text-green transition-colors duration-300 ease-in-out w-1/2">Повернутися до послуг</Link>
     </div>
     </div>
     </div>

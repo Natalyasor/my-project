@@ -1,5 +1,6 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route,} from 'react-router-dom';
+import { AnimatePresence } from 'framer-motion';
 import HomePage from './pages/Homepage';
 import About from './pages/About';
 import Service from './pages/Service';
@@ -8,11 +9,13 @@ import AlbomDetails from './pages/AlbomDetails';
 import Contacts from './pages/Contacts';
 import Tariffs from './pages/Tariffs';
 
+
+
+
 function App() {
  
-
   return (
-  
+  <AnimatePresence>
  <Router>
   <Routes>
     <Route path='/Homepage' element={< HomePage/>}/>
@@ -24,6 +27,8 @@ function App() {
             <Route path='/Tariffs' element={< Tariffs/>}/>
   </Routes>
  </Router>
+  </AnimatePresence>
+
   )
 }
 

@@ -9,7 +9,7 @@ const LanguageSwitcher = () => {
         onClick={() => setLang("ua")}
         className={`px-3 py-1 rounded transition ${
           lang === "ua"
-            ? "bg-yellow-500 text-white"
+            ? "bg-dunkel-pink text-milch font-bold"
             : "bg-gray-200 hover:bg-gray-300"
         }`}
       >
@@ -20,7 +20,7 @@ const LanguageSwitcher = () => {
         onClick={() => setLang("en")}
         className={`px-3 py-1 rounded transition ${
           lang === "en"
-            ? "bg-yellow-500 text-white"
+            ? "bg-dunkel-pink text-milch font-bold"
             : "bg-gray-200 hover:bg-gray-300"
         }`}
       >

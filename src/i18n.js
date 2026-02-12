@@ -19,6 +19,11 @@ const translations = {
    development_photocalendar: "Розробка дизайну фотокалендарів",
    my_calendar: "Мої календарі зроблені з любов'ю",
    ns:"Наталія Сороколіт",
+   photo:"Фотокалендарі та фотоальбоми",
+   back_to:"Повернутися на головну",
+   go:"Повернутися назад",
+   calendars:"Фотокалендарі",
+   albums:"Фотоальбоми",
   },
   en: {
    about: "About",
@@ -40,6 +45,11 @@ const translations = {
    development_photocalendar: " Development of photocalendar design",
    my_calendar: "My calendars are made with love",
    ns: "Natalya Sorokolit",
+   photo:"Photo calendars and photo albums",
+   back_to:"Back to the homepage",
+   go:"Go back",
+   albums:"Photo albums",
+   calendars: "Photo calendars",
   },
 };
 

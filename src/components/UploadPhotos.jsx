@@ -80,8 +80,8 @@ setFiles([]);
       <button
         onClick={handleUpload}
         disabled={loading}
-        className={`px-4 py-2 rounded text-gold-rot hover:text-white lg:text-lg md:text-sm font-semibold ${
-          loading ?  " bg-gray-400 cursor-not-allowed" : " bg-green-700 w-full hover:bg-green-800 "
+        className={`px-4 py-2 rounded text-milch hover:text-hell-pink transition-colors duration-300 ease-in-out lg:text-lg md:text-sm font-semibold ${
+          loading ?  " bg-gray-400 cursor-not-allowed" : " bg-green w-full hover:bg-dunkel-green"
         }`}
       >
         {loading ? "Завантаження..." : "Завантажити"} 

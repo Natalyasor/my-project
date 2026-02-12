@@ -1,6 +1,7 @@
 
 
 const tariffs = [
+    
  {
         title:"Календар хатинка",
          price: "450 грн",
